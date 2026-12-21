@@ -4,6 +4,9 @@ const { Server } = require("socket.io");
 const path = require("path");
 
 const app = express();
+app.get("/sitemap.xml", (req, res) => {
+  res.sendFile(path.join(__dirname, "sitemap.xml"));
+});
 const server = http.createServer(app);
 const io = new Server(server);
 app.get("/", (req, res) => {
