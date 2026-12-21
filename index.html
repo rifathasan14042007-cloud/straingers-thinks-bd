@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="অপরিচিত মানুষের সঙ্গে নিরাপদে টেক্সট চ্যাট করুন।">
+  <title>Stranger Chat — Anonymous Text Chat</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">S</span><span id="brandName">Stranger Chat</span></a>
+    <div class="top-right"><span class="online-dot"></span><span>Anonymous chat</span><button class="icon-btn" id="helpBtn" aria-label="Safety tips">?</button></div>
+  </header>
+  <main class="shell">
+    <section class="intro">
+      <div class="eyebrow"><span class="pulse"></span> RANDOM TEXT CHAT</div>
+      <h1>নতুন কারও সঙ্গে<br><span>কথা শুরু করো।</span></h1>
+      <p>একদম অচেনা মানুষের সঙ্গে, নিজের পরিচয় গোপন রেখে কথা বলো।</p>
+      <div class="trust"><span>✓</span> No signup <span>·</span> <span>✓</span> Anonymous <span>·</span> <span>✓</span> Free to chat</div>
+    </section>
+    <section class="chat-card" aria-label="Chat area">
+      <div class="chat-head">
+        <div class="avatar">?</div><div class="person"><strong id="statusTitle">তোমার সঙ্গী খুঁজছি</strong><small id="statusSub">Connect চাপলে শুরু হবে</small></div>
+        <span class="status-pill" id="statusPill">OFFLINE</span>
+      </div>
+      <div class="messages" id="messages">
+        <div class="welcome"><div class="welcome-icon">✦</div><strong>স্বাগতম!</strong><p>অপরিচিত কারও সঙ্গে চ্যাট শুরু করতে নিচের বাটনে চাপ দাও।</p></div>
+      </div>
+      <div class="typing" id="typing"></div>
+      <form class="composer" id="chatForm">
+        <input id="messageInput" maxlength="1000" autocomplete="off" placeholder="প্রথমে একজনের সঙ্গে কানেক্ট হও..." disabled>
+        <button class="send-btn" id="sendBtn" disabled aria-label="Send message">➤</button>
+      </form>
+      <div class="actions">
+        <button class="primary" id="connectBtn">✦ Connect</button>
+        <button class="secondary" id="nextBtn" disabled>Next →</button>
+        <button class="report" id="reportBtn" disabled>⚑ Report</button>
+      </div>
+      <p class="safety-note">ব্যক্তিগত তথ্য, পাসওয়ার্ড বা আর্থিক তথ্য শেয়ার কোরো না।</p>
+    </section>
+    <section class="features">
+      <div><span class="feature-icon">◉</span><strong>পরিচয় গোপন</strong><p>অ্যাকাউন্ট ছাড়াই চ্যাট</p></div>
+      <div><span class="feature-icon">↗</span><strong>নতুন সংযোগ</strong><p>যেকোনো সময় Next</p></div>
+      <div><span class="feature-icon">⚑</span><strong>নিরাপত্তা আগে</strong><p>Report করার সুবিধা</p></div>
+    </section>
+    <footer>© <span id="year"></span> <span id="footerBrand">Stranger Chat</span> · Be kind. Stay safe.</footer>
+  </main>
+  <dialog id="helpDialog"><button class="close" id="closeHelp">×</button><h2>নিরাপদে চ্যাট করো</h2><ul><li>নিজের ফোন নম্বর, ঠিকানা বা পাসওয়ার্ড দেবে না।</li><li>কাউকে টাকা পাঠাবে না।</li><li>অস্বস্তিকর আচরণ দেখলে Report বা Next চাপবে।</li><li>এই সেবাটি প্রাপ্তবয়স্কদের জন্য (১৮+) নির্ধারিত।</li></ul><button class="primary full" id="okHelp">বুঝেছি</button></dialog>
+  <script src="/socket.io/socket.io.js"></script><script src="/app.js"></script>
+</body></html>
